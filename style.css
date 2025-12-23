@@ -1,0 +1,46 @@
+/* Atur background halaman web biar warnanya abu-abu tipis (soft) */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Header kotak form utama yang warna biru */
+.card-header-main {
+    background-color: #007bff;
+    color: white; /* Warna tulisan putih */
+    padding: 15px; /* Jarak dalam kotak */
+    font-weight: bold; /* Tulisan jadi tebal */
+}
+
+/* Gaya untuk label form biar tulisannya tebal */
+.form-label {
+    font-weight: bold;
+}
+
+/* Gaya khusus untuk kotak alert sukses (warna hijau muda) */
+.alert-custom-error {
+    /* Warna latar belakang gradasi dari hijau muda ke hijau agak gelap */
+    background: linear-gradient(to bottom, #f8d7da 0%, #f1b0b7 100%);
+    color: #721c24; /* Warna tulisan merah gelap */
+    border: 1px solid #f5c6cb; /* Garis pinggir kotak */
+    padding: 12px;
+    border-radius: 5px; /* Biar sudut kotaknya gak tajam (melengkung) */
+    margin-top: 15px;
+}
+
+/* Kelas warna khusus kalau mahasiswa dinyatakan LULUS (Warna Hijau) */
+.bg-lulus {
+    background-color: #198754 !important;
+    color: white !important;
+}
+
+/* Kelas warna khusus kalau mahasiswa TIDAK LULUS (Warna Merah) */
+.bg-gagal {
+    background-color: #dc3545 !important;
+    color: white !important;
+}
+
+/* Gaya tulisan untuk status (LULUS/TIDAK LULUS) */
+.status-bold {
+    font-weight: bold;
+    text-transform: uppercase; /* Biar otomatis jadi huruf kapital semua */
+}
